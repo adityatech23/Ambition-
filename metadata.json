@@ -1,0 +1,8 @@
+{
+  "name": "Ambition Institute of Management & Technology",
+  "description": "Digital education, CAD/IT course catalogue, admission enquiry, student services, and CMS platform for Ambition Institute of Management & Technology, Azamgarh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

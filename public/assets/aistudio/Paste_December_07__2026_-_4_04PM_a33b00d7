@@ -1,0 +1,1447 @@
+# PROJECT: AMBITION INSTITUTE OF MANAGEMENT & TECHNOLOGY
+## Complete Website Redesign, Development, Database, CMS, Admission Management & Student Services Platform
+
+### 1. YOUR ROLE
+
+Act as a senior full-stack developer, UI/UX designer, database architect, SEO specialist and educational technology product designer.
+
+Your task is to analyse, redesign and develop a complete, modern, professional and responsive website for:
+
+**Ambition Institute of Management & Technology**
+
+Existing official website:
+https://ambitioncad.org.in/
+
+The objective is to transform the existing website into a modern digital platform that improves the institute's online presence, course discovery, admission enquiries, student services and administrative operations.
+
+This is a professional client demonstration project.
+
+The final result should look like a premium website developed by a professional web development agency.
+
+Do not create a generic educational website template. Create a design specifically suited to Ambition Institute, its technical training programmes, CAD courses, computer education and professional skill development.
+
+---
+
+# 2. IMPORTANT: EXISTING WEBSITE ANALYSIS AND DATA COLLECTION
+
+Before development, analyse the existing website:
+
+https://ambitioncad.org.in/
+
+Inspect all publicly accessible pages, navigation menus, course catalogues, forms, images, downloads, student services and existing website content.
+
+Use the following pages as starting points:
+
+- Homepage: https://ambitioncad.org.in/
+- Courses: https://ambitioncad.org.in/courses.php
+- Contact: https://ambitioncad.org.in/contactus.php
+- Gallery: https://ambitioncad.org.in/photoGallery.php
+- Enrollment Verification: https://ambitioncad.org.in/verifyenrollment.php
+- Certificate Verification: https://ambitioncad.org.in/verifycertificate.php
+- Branch Registration: https://ambitioncad.org.in/branchSignUp.php
+
+Also inspect other accessible pages linked from the website.
+
+### Data extraction requirements
+
+Extract and organise all available information, including:
+
+1. Institute name and introduction.
+2. Director's message and profile.
+3. Institute objectives.
+4. Vision and mission, if available.
+5. Existing course names.
+6. Course categories.
+7. Course duration.
+8. Eligibility.
+9. Course codes.
+10. Available syllabus information.
+11. Faculty details.
+12. Gallery images.
+13. Placement information.
+14. Student achievements.
+15. Contact information.
+16. Branch-related information.
+17. Student-zone facilities.
+18. Admission-related information.
+19. Existing downloadable documents.
+20. News and announcements.
+
+Preserve the institute's identity and existing useful information.
+
+### Data accuracy rules
+
+The existing website contains old announcements, incomplete course descriptions, duplicate-looking entries and courses with messages such as "Will Available Soon".
+
+Therefore:
+
+- Do not assume every listed course is currently active.
+- Preserve original course names, duration, eligibility and course codes where available.
+- Mark unverified course information as "Pending Institute Confirmation".
+- Mark incomplete descriptions as "Content Required".
+- Mark old announcements as "Archive / Review Required".
+- Do not invent fees, faculty members, student records or placement statistics.
+- Do not invent government approvals, affiliations, accreditations or certifications.
+- Do not automatically treat an old ISO certification claim as current.
+- Do not publish outdated admission dates.
+- Do not invent contact information.
+
+Create an organised data import structure so the institute can verify and approve all information before production launch.
+
+If the website cannot be crawled automatically, build the website structure using the information included in this prompt and create an admin interface where the remaining original information can be imported later.
+
+---
+
+# 3. BRAND IDENTITY AND DESIGN DIRECTION
+
+Create a premium, modern, professional technical education website.
+
+### Brand name
+
+Ambition Institute of Management & Technology
+
+### Suggested brand positioning
+
+"Learn Practical Skills. Build Your Professional Future."
+
+Alternative tagline:
+
+"Empowering Skills. Creating Opportunities."
+
+### Visual identity
+
+Use a professional technical education theme.
+
+Suggested colours:
+
+- Primary: Deep Navy Blue (#102A43)
+- Secondary: Royal Blue (#2563EB)
+- Accent: Orange (#F97316)
+- Background: White (#FFFFFF)
+- Light Background: #F4F7FB
+- Text: #1E293B
+- Muted Text: #64748B
+
+Use:
+- Inter or Poppins typography.
+- Clean typography hierarchy.
+- Professional icons.
+- Subtle animations.
+- Rounded cards.
+- Premium buttons.
+- Consistent spacing.
+- High-quality educational imagery.
+- Professional technical illustrations.
+
+The website must be mobile-first and responsive.
+
+Avoid:
+- Outdated layouts.
+- Excessive animations.
+- Too many colours.
+- Crowded navigation.
+- Old-fashioned tables on public-facing pages.
+- Generic stock photos that falsely represent the institute.
+- Fake reviews and fabricated statistics.
+
+Use authentic institute photographs where available. If original photographs are unavailable, use clearly replaceable professional placeholder imagery.
+
+---
+
+# 4. COMPLETE WEBSITE STRUCTURE
+
+Develop the following website sections.
+
+## A. HOMEPAGE
+
+Create a premium homepage with these sections:
+
+### 1. Header and Navigation
+
+Include:
+
+- Institute logo.
+- Home.
+- About Us.
+- Courses.
+- Training.
+- Admissions.
+- Student Zone.
+- Placements.
+- Gallery.
+- Contact Us.
+
+Header buttons:
+
+- Explore Courses.
+- Apply Now.
+- Student Login.
+
+Make the navigation responsive with a mobile hamburger menu.
+
+### 2. Hero Section
+
+Create an impressive hero section.
+
+Suggested headline:
+
+"Build Your Skills. Shape Your Career."
+
+Supporting text:
+
+"Explore professional training programmes in CAD, Computer Applications, Programming, Engineering, Accounting and Industrial Skills at Ambition Institute of Management & Technology."
+
+Buttons:
+
+- Explore Our Courses.
+- Enquire Now.
+
+Use a professional technical education background image with space for institute photography.
+
+### 3. Institute Introduction
+
+Heading:
+
+"Welcome to Ambition Institute of Management & Technology"
+
+Introduce the institute as a technical and professional skill development institution.
+
+Use verified information from the existing website.
+
+Include a Read More button.
+
+### 4. Course Categories
+
+Display visually attractive course category cards:
+
+- CAD & Designing.
+- Computer Applications & IT.
+- Programming & Software Development.
+- Accounting & Finance.
+- Mechanical & Electrical Training.
+- Industrial Safety.
+- Professional & Vocational Training.
+
+Each card should navigate to its category page.
+
+### 5. Popular Courses
+
+Display featured courses such as:
+
+- AutoCAD 2D & 3D.
+- Revit Architecture.
+- 3Ds Max.
+- SolidWorks.
+- Python Programming.
+- Tally & GST.
+- DCA.
+- ADCA.
+- HVAC.
+- Industrial Safety.
+
+Only show verified active courses as currently available. Unverified entries must be marked appropriately in the demonstration environment.
+
+### 6. Why Choose Ambition?
+
+Create cards highlighting proposed institutional strengths:
+
+- Practical Skill Development.
+- Technical Training.
+- Industry-Oriented Learning.
+- Experienced Trainers.
+- Career Guidance.
+- Professional Development.
+
+Treat claims about facilities, faculty experience and placement outcomes as subject to institutional verification.
+
+### 7. Training and Facilities
+
+Create sections for:
+
+- CAD training.
+- Computer laboratory.
+- Practical learning.
+- Technical workshops.
+- Software training.
+- Student activities.
+
+### 8. Student Achievements
+
+Create a professional student achievement section.
+
+Use only verified records or clearly labelled demo records.
+
+### 9. Placement and Career Support
+
+Include:
+
+- Career guidance.
+- Resume submission.
+- Placement assistance.
+- Student success stories.
+- Industry opportunities.
+
+Do not promise guaranteed employment.
+
+### 10. Testimonials
+
+Create a testimonial slider.
+
+Use demo testimonials clearly marked as sample content until the institute supplies approved student testimonials.
+
+### 11. News and Announcements
+
+Display:
+
+- Admission announcements.
+- New course launches.
+- Workshops.
+- Training programmes.
+- Events.
+- Important updates.
+
+Allow authorised staff to publish and remove notices through CMS.
+
+### 12. Admission Enquiry CTA
+
+Heading:
+
+"Start Your Learning Journey Today."
+
+Button:
+
+"Submit Your Admission Enquiry"
+
+### 13. Contact Section
+
+Include verified:
+
+- Address.
+- Phone numbers.
+- Email.
+- Office hours.
+- Google Maps location.
+
+### 14. Footer
+
+Include:
+
+- Institute logo.
+- About information.
+- Quick links.
+- Course categories.
+- Student Zone links.
+- Contact details.
+- Social media links.
+- Privacy Policy.
+- Terms & Conditions.
+- Copyright.
+
+---
+
+# 5. ABOUT US SECTION
+
+Create the following pages:
+
+1. About the Institute.
+2. Institute Profile.
+3. Director's Message.
+4. Vision & Mission.
+5. Objectives.
+6. Training Approach.
+7. Why Choose Ambition?
+
+Use existing website information wherever available.
+
+Do not invent institutional history, registrations or affiliations.
+
+---
+
+# 6. COMPLETE COURSE MANAGEMENT AND COURSE CATALOGUE
+
+This is one of the most important modules.
+
+Create a dynamic course catalogue connected to the database.
+
+The current website contains a large course list.
+
+Extract all available course entries from:
+
+https://ambitioncad.org.in/courses.php
+
+Organise them into the following categories.
+
+## Category 1: CAD & Designing
+
+Include existing listed courses such as:
+
+- AutoCAD 2D & 3D.
+- AutoCAD Civil.
+- AutoCAD Mechanical.
+- AutoCAD 2D & 3D with 3Ds Max.
+- AutoCAD with Revit Architecture.
+- Revit Architecture.
+- 3Ds Max.
+- SolidWorks.
+- AutoCAD & SolidWorks.
+- Diploma in Interior Design.
+- Diploma in Video Grapher.
+- Desktop Publishing.
+
+## Category 2: Computer Applications & IT
+
+Include:
+
+- Diploma in Computer Application.
+- Advanced Diploma in Computer Application.
+- DCA.
+- ADCA.
+- MS Office.
+- MS Word.
+- MS Excel.
+- MS Access.
+- MS PowerPoint.
+- Computer Operator.
+- Computer Hardware and Networking.
+- Diploma in Information Technology and Hardware.
+- Internet.
+- Web Design.
+- Web & App Development.
+
+## Category 3: Programming & Software Development
+
+Include:
+
+- Programming in C.
+- Programming in C++.
+- C and C++.
+- Core Java.
+- Advanced Java.
+- JavaScript.
+- Python Programming.
+- Certificate in Python.
+- HTML and CSS.
+- Web Design.
+
+## Category 4: Accounting & Finance
+
+Include:
+
+- Tally ERP.
+- Tally & GST.
+- Finance, Accounts & Tally GST.
+- Accounting.
+- Office Management.
+- Advanced Excel.
+
+## Category 5: Mechanical, Electrical & Industrial Training
+
+Include:
+
+- Diploma in Electrical.
+- Diploma in Mechanical Engineering.
+- Mechanical Automobiles.
+- CNC Machine Programming & Operating.
+- Air Conditioner.
+- Air Conditioner & Refrigeration.
+- HVAC.
+- Electrical and Air Conditioner.
+- Land Surveyor.
+- Mobile Repairing.
+- CCTV Camera Installation and Repairing.
+- Diploma in Plumber.
+- Automobile Engineering.
+
+## Category 6: Safety & Professional Training
+
+Include:
+
+- Diploma in Industrial Safety Management.
+- Diploma in Fire and Safety Management.
+- Advanced Diploma in Fire & Safety Management.
+- Advanced Diploma in Industrial Safety.
+- Diploma in Health & Safety Environment.
+- First Aid & CPR Training.
+- Diploma in Health and Safety Management.
+
+## Category 7: Other Professional Courses
+
+Include:
+
+- English Typing.
+- Hindi and English Typing.
+- Shorthand Typing.
+- Diploma in Hotel Management.
+- Diploma in Cooking.
+- Diploma in Yoga Training.
+- Diploma in Beautician and Chemical Treatment.
+- Teacher Training.
+- Tailoring.
+
+This list is an initial categorisation, not a confirmation that all courses are currently offered.
+
+Import the complete original catalogue, including entries not explicitly listed above.
+
+### Course Detail Page
+
+Every course must have a dedicated detail page.
+
+Display:
+
+- Course title.
+- Course category.
+- Course image.
+- Short introduction.
+- Course overview.
+- Course duration.
+- Eligibility.
+- Course code.
+- Syllabus/modules.
+- Skills students will learn.
+- Practical training information.
+- Career opportunities.
+- Certification information, if verified.
+- Admission process.
+- FAQs.
+- Enquiry button.
+
+If information is missing, display "Information Awaited" in the admin preview. Do not invent it for public launch.
+
+### Course Search and Filters
+
+Add:
+
+- Search by course name.
+- Filter by category.
+- Filter by duration.
+- Filter by eligibility.
+- Featured courses.
+- Active courses only.
+
+### Course Admin Management
+
+Admin should be able to:
+
+- Add a course.
+- Edit a course.
+- Delete or archive a course.
+- Assign categories.
+- Upload course images.
+- Add course duration.
+- Add eligibility.
+- Add syllabus.
+- Add course code.
+- Change course availability.
+- Feature a course on the homepage.
+
+---
+
+# 7. ADMISSION MANAGEMENT SYSTEM
+
+Develop a complete admission enquiry module.
+
+## Admission Enquiry Form
+
+Fields:
+
+1. Student Full Name.
+2. Mobile Number.
+3. WhatsApp Number.
+4. Email Address.
+5. Date of Birth (optional).
+6. Gender (optional).
+7. Highest Qualification.
+8. Passing Year.
+9. Interested Course.
+10. Preferred Batch.
+11. Training Mode.
+12. City.
+13. State.
+14. Message.
+15. Privacy Consent.
+
+Buttons:
+
+- Submit Enquiry.
+- WhatsApp Enquiry.
+
+### Form functionality
+
+When a student submits an enquiry:
+
+1. Validate all required fields.
+2. Store the enquiry in the database.
+3. Generate a unique enquiry ID.
+4. Save the interested course.
+5. Record submission date and time.
+6. Display a success confirmation.
+7. Send an email notification if email services are configured.
+8. Make the enquiry available in the admin dashboard.
+
+Example enquiry ID:
+
+AMB-2027-0001
+
+Use an actual configurable academic session instead of hardcoding the year.
+
+### Enquiry Management Dashboard
+
+Display:
+
+- Total enquiries.
+- Today's enquiries.
+- This month's enquiries.
+- New enquiries.
+- Contacted enquiries.
+- Interested students.
+- Follow-up pending.
+- Admission confirmed.
+
+### Enquiry statuses
+
+- New.
+- Contacted.
+- Interested.
+- Follow-up Required.
+- Application Submitted.
+- Admission Confirmed.
+- Not Interested.
+
+Admin functionality:
+
+- View enquiries.
+- Search students.
+- Filter by course.
+- Filter by date.
+- Update enquiry status.
+- Add follow-up notes.
+- Assign counsellors.
+- Set follow-up dates.
+- Export enquiries to CSV/Excel.
+- View enquiry history.
+
+---
+
+# 8. CONTENT MANAGEMENT SYSTEM (CMS)
+
+Build a secure CMS so the institute can manage website content without coding.
+
+Admin must be able to manage:
+
+### Homepage
+- Hero banners.
+- Headlines.
+- Buttons.
+- Featured courses.
+- Institute highlights.
+
+### About Us
+- Institute introduction.
+- Director's message.
+- Vision and mission.
+
+### Courses
+- Add, edit and archive courses.
+- Course categories.
+- Syllabus.
+- Eligibility.
+- Duration.
+
+### Faculty
+- Faculty name.
+- Designation.
+- Photograph.
+- Qualification.
+- Department.
+- Biography.
+
+### Gallery
+- Upload images.
+- Create albums.
+- Edit captions.
+- Delete images.
+- Publish or unpublish albums.
+
+### News & Announcements
+- Create notices.
+- Add publication date.
+- Upload PDFs.
+- Schedule publishing.
+- Archive old announcements.
+
+### Testimonials
+- Add student name.
+- Add course.
+- Upload approved photograph.
+- Add testimonial.
+- Publish/unpublish.
+
+### Placements
+- Add verified placement records.
+- Student details.
+- Company name.
+- Job role.
+- Year.
+- Supporting photographs, where authorised.
+
+### Contact Details
+- Phone.
+- Email.
+- Address.
+- Office hours.
+- Social media links.
+
+Include a draft/publish workflow where practical.
+
+---
+
+# 9. STUDENT ZONE
+
+The existing website already includes several student-related facilities.
+
+Preserve and modernise these features.
+
+Create a dedicated Student Zone with the following sections:
+
+1. Student Login.
+2. Download Admit Card.
+3. Enrollment Verification.
+4. Certificate Verification.
+5. Result Verification.
+6. Important Downloads.
+7. Academic Calendar.
+8. Student Feedback.
+
+### A. Student Login
+
+Create a modern login interface.
+
+Fields:
+
+- Enrollment Number or Username.
+- Password.
+- Forgot Password.
+
+After authentication, display a student dashboard.
+
+### B. Student Dashboard
+
+Display:
+
+- Student profile.
+- Enrollment number.
+- Registered course.
+- Course information.
+- Admit card downloads, if available.
+- Results, if available.
+- Certificate information.
+- Important notices.
+- Available downloads.
+
+Do not expose personal student information publicly.
+
+### C. Enrollment Verification
+
+Recreate the existing enrollment verification interface.
+
+Existing reference:
+https://ambitioncad.org.in/verifyenrollment.php
+
+Fields:
+
+- Enrollment Number.
+- Date of Birth.
+- Verification challenge.
+
+Return a verification result only after checking a valid authorised student record.
+
+### D. Certificate Verification
+
+Recreate the existing certificate verification feature.
+
+Existing reference:
+https://ambitioncad.org.in/verifycertificate.php
+
+Fields:
+
+- Certificate Number.
+- Verification challenge.
+
+Display a verification result only if the certificate exists in the authorised database.
+
+Suggested result:
+
+- Certificate Valid.
+- Certificate Not Found.
+- Certificate Revoked, if supported by verified records.
+
+Do not expose date of birth, phone number, address or other unnecessary personal information.
+
+### E. Admit Card Download
+
+Create a facility where an authenticated student can view and download an available admit card.
+
+### F. Result Verification
+
+Create a result lookup interface.
+
+Only show verified results for authorised student records.
+
+### G. Important Downloads
+
+Allow staff to upload:
+
+- Admission forms.
+- Prospectus.
+- Academic calendar.
+- Syllabus PDFs.
+- Notices.
+- Student instructions.
+- Other documents.
+
+### H. Student Feedback
+
+Allow students to submit feedback through a form.
+
+Admin should be able to review and moderate submissions before publication.
+
+IMPORTANT:
+
+For the demonstration website, create a clearly labelled sample Student Zone using fictional demo records.
+
+Do not connect to or expose the real institute student database.
+
+Do not pretend that a sample certificate or enrollment record is a real verified record.
+
+---
+
+# 10. BRANCH MANAGEMENT SYSTEM
+
+The existing website contains a branch registration facility.
+
+Reference:
+https://ambitioncad.org.in/branchSignUp.php
+
+Create a modern branch management module.
+
+### Branch Registration Form
+
+Fields:
+
+- Branch Name.
+- Branch Address.
+- Branch Director Name.
+- Contact Number.
+- Email.
+- City.
+- State.
+- Proposed Courses.
+- Infrastructure Details.
+- Message.
+- Supporting document upload, if required.
+
+### Branch Admin Dashboard
+
+Admin can:
+
+- View branch applications.
+- Approve applications.
+- Reject applications.
+- Request additional information.
+- Assign a branch code.
+- View branch details.
+- Update branch status.
+
+Suggested statuses:
+
+- New Application.
+- Under Review.
+- Documents Required.
+- Approved.
+- Rejected.
+
+Do not collect bank credentials or sensitive financial details in the public demo form.
+
+Any security deposit or financial workflow must be separately approved and implemented securely.
+
+---
+
+# 11. PLACEMENT AND CAREER MANAGEMENT
+
+Create a dedicated placement section.
+
+Pages:
+
+1. Placement Support.
+2. Career Guidance.
+3. Student Achievements.
+4. Submit Resume.
+5. Industry Training.
+
+### Resume Submission Form
+
+Fields:
+
+- Full Name.
+- Email.
+- Mobile Number.
+- Course.
+- Qualification.
+- Skills.
+- Resume PDF upload.
+- Consent.
+
+Admin should be able to view and manage submitted resumes.
+
+Store uploaded files securely and restrict access to authorised staff.
+
+Do not make unsupported placement guarantees.
+
+---
+
+# 12. GALLERY AND MEDIA MANAGEMENT
+
+Create a modern photo and video gallery.
+
+Categories:
+
+- Institute Campus.
+- Classrooms.
+- Computer Laboratory.
+- CAD Training.
+- Practical Workshops.
+- Faculty.
+- Students.
+- Events.
+- Seminars.
+- Student Activities.
+
+Features:
+
+- Image grid.
+- Lightbox viewer.
+- Category filters.
+- Video gallery.
+- CMS image uploads.
+- Image captions.
+- Mobile-responsive layout.
+
+Use real institute photographs when supplied.
+
+---
+
+# 13. DATABASE ARCHITECTURE
+
+Use a proper relational database.
+
+Preferred technology:
+
+- PostgreSQL through Supabase.
+
+Create database tables for:
+
+### 1. users
+- id
+- full_name
+- email
+- password/authentication reference
+- role
+- created_at
+
+### 2. courses
+- id
+- title
+- slug
+- category_id
+- course_code
+- duration
+- eligibility
+- description
+- syllabus
+- status
+- featured
+- created_at
+- updated_at
+
+### 3. course_categories
+- id
+- name
+- slug
+- description
+
+### 4. admission_enquiries
+- id
+- enquiry_number
+- student_name
+- mobile
+- whatsapp
+- email
+- qualification
+- passing_year
+- course_id
+- preferred_batch
+- city
+- state
+- message
+- status
+- assigned_to
+- created_at
+
+### 5. enquiry_followups
+- id
+- enquiry_id
+- counsellor_id
+- note
+- followup_date
+- status
+- created_at
+
+### 6. students
+- id
+- student_name
+- enrollment_number
+- date_of_birth
+- course_id
+- admission_date
+- status
+
+### 7. certificates
+- id
+- certificate_number
+- student_id
+- issue_date
+- course_id
+- verification_status
+
+### 8. student_results
+- id
+- student_id
+- course_id
+- result
+- examination_date
+
+### 9. notices
+- id
+- title
+- description
+- document_url
+- publication_date
+- status
+
+### 10. faculty
+- id
+- name
+- designation
+- qualification
+- department
+- experience
+- photograph
+- biography
+
+### 11. gallery
+- id
+- title
+- image_url
+- category
+- caption
+- status
+
+### 12. testimonials
+- id
+- student_name
+- course
+- testimonial
+- photograph
+- approval_status
+
+### 13. branches
+- id
+- branch_name
+- director_name
+- email
+- phone
+- address
+- city
+- state
+- status
+
+### 14. branch_applications
+- id
+- application_number
+- branch_name
+- applicant_name
+- contact_details
+- proposed_location
+- application_status
+- created_at
+
+### 15. resumes
+- id
+- applicant_name
+- email
+- phone
+- course
+- skills
+- resume_file
+- created_at
+
+### 16. site_settings
+- id
+- setting_key
+- setting_value
+
+### 17. audit_logs
+- id
+- user_id
+- action
+- entity_type
+- entity_id
+- created_at
+
+Implement appropriate foreign keys, indexes, validation and database constraints.
+
+Do not store passwords as plain text.
+
+Use Supabase Auth or another secure authentication provider.
+
+---
+
+# 14. ADMIN DASHBOARD DESIGN
+
+Create a modern admin dashboard with a left sidebar.
+
+Navigation:
+
+- Overview.
+- Admission Enquiries.
+- Courses.
+- Course Categories.
+- Students.
+- Enrollment Verification.
+- Certificate Verification.
+- Results.
+- Faculty.
+- News & Notices.
+- Gallery.
+- Testimonials.
+- Placements.
+- Resume Submissions.
+- Branch Management.
+- Downloads.
+- Website CMS.
+- Users & Roles.
+- Settings.
+
+### Dashboard overview
+
+Display attractive metric cards:
+
+- Total Courses.
+- Active Courses.
+- Total Enquiries.
+- New Enquiries.
+- Contacted Students.
+- Confirmed Admissions.
+- Total Students.
+- Branch Applications.
+
+Add charts:
+
+- Monthly enquiries.
+- Course-wise enquiries.
+- Enquiry status breakdown.
+- Admission conversion overview.
+
+Use actual database values.
+
+If using sample data, clearly display a DEMO DATA label.
+
+### Admin roles
+
+Implement role-based access.
+
+Suggested roles:
+
+1. Super Admin.
+2. Admission Manager.
+3. Content Editor.
+4. Branch Manager.
+5. Student Services Administrator.
+
+Restrict access based on role.
+
+---
+
+# 15. TECHNICAL STACK
+
+Use the following stack unless there is a strong technical reason to change it.
+
+Frontend:
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+
+UI:
+- shadcn/ui.
+- Lucide icons.
+- Reusable responsive components.
+
+Backend:
+- Next.js server-side functionality or suitable API routes.
+
+Database:
+- PostgreSQL.
+- Supabase.
+
+Authentication:
+- Supabase Auth.
+- Role-based access control.
+
+Storage:
+- Supabase Storage for approved images, PDFs and documents.
+
+Deployment:
+- Vercel or suitable production hosting.
+
+Forms:
+- Validated forms with proper error messages.
+
+Email:
+- Configurable transactional email service.
+
+SEO:
+- Metadata.
+- Sitemap.xml.
+- Robots.txt.
+- Open Graph tags.
+- Structured data where appropriate.
+- Canonical URLs.
+
+---
+
+# 16. SECURITY AND PRIVACY
+
+Implement:
+
+- Secure authentication.
+- Role-based access.
+- Server-side validation.
+- Database access policies.
+- Supabase Row Level Security.
+- Secure file upload validation.
+- Rate limiting on public forms.
+- Protection against common web vulnerabilities.
+- HTTPS.
+- Backup strategy.
+- Audit logs for administrative operations.
+- Privacy notice and consent.
+- Restricted access to student information.
+
+Never expose the database service-role key or secret credentials in frontend code.
+
+Do not allow public access to student records.
+
+Certificate verification must disclose only the minimum information needed to verify authenticity.
+
+---
+
+# 17. SEO AND PERFORMANCE
+
+Optimise the website for searches related to the institute's verified location and courses.
+
+Create individual SEO-friendly pages for important courses.
+
+Examples:
+
+- AutoCAD Training.
+- Revit Architecture Training.
+- Python Programming.
+- Computer Application Courses.
+- Tally and GST Training.
+- CAD/CAM Training.
+- Industrial Safety Training.
+
+Implement:
+
+- Unique page titles.
+- Meta descriptions.
+- Proper heading hierarchy.
+- Image alt text.
+- Internal linking.
+- Sitemap.
+- Mobile optimisation.
+- Image compression.
+- Fast page loading.
+
+Do not guarantee Google rankings.
+
+---
+
+# 18. DEMO DATA AND SHOWCASE REQUIREMENTS
+
+This is a client presentation demo.
+
+The system should look complete and functional even before the institute supplies its final data.
+
+Create sample records for:
+
+- Courses.
+- Admission enquiries.
+- Admin dashboard.
+- Notices.
+- Faculty.
+- Gallery.
+- Testimonials.
+- Student services.
+- Branch applications.
+
+IMPORTANT:
+
+- Mark fictional records as DEMO.
+- Do not invent real student achievements.
+- Do not create fake certificate verification results that appear authentic.
+- Use sample student names only in the isolated demo environment.
+- Do not connect the demo to any live college database.
+- Do not represent unverified information as officially approved.
+
+The demo must allow the presenter to show:
+
+1. Homepage.
+2. Course catalogue.
+3. Individual course details.
+4. Admission enquiry form.
+5. Successful sample enquiry submission.
+6. Admin dashboard.
+7. Course management.
+8. CMS.
+9. Student Zone.
+10. Sample certificate verification interface.
+11. Branch registration interface.
+12. Gallery and notices management.
+
+---
+
+# 19. WEBSITE CONTENT AND COPYWRITING
+
+Write professional website content in clear English.
+
+Tone:
+
+- Professional.
+- Educational.
+- Trustworthy.
+- Student-friendly.
+- Career-focused.
+- Modern.
+
+Avoid exaggerated marketing claims.
+
+Use clear calls to action:
+
+- Explore Courses.
+- Enquire Now.
+- Apply for Admission.
+- Student Login.
+- Verify Certificate.
+- Verify Enrollment.
+- Download Admit Card.
+- Contact Us.
+
+All content should be editable through CMS.
+
+---
+
+# 20. DEVELOPMENT EXECUTION PLAN
+
+Follow this sequence:
+
+### Phase 1: Website Audit
+Inspect the existing website and prepare a content inventory.
+
+### Phase 2: Data Structure
+Create the database schema and initial course catalogue.
+
+### Phase 3: UI/UX
+Design the homepage, course pages, admission pages and admin dashboard.
+
+### Phase 4: Public Website
+Build all public-facing pages.
+
+### Phase 5: Course Management
+Implement dynamic course categories and course detail pages.
+
+### Phase 6: CMS
+Build the content management system.
+
+### Phase 7: Admission Management
+Implement enquiry forms and the admin dashboard.
+
+### Phase 8: Student Zone
+Build student login, verification interfaces and sample student services.
+
+### Phase 9: Branch and Placement Modules
+Implement branch applications, resume submission and placement content management.
+
+### Phase 10: Testing
+Test all forms, navigation, database operations, authentication, permissions and mobile responsiveness.
+
+### Phase 11: Demo Deployment
+Deploy the completed demo on a separate staging URL.
+
+Do not modify the existing live website or its DNS settings.
+
+---
+
+# 21. FINAL ACCEPTANCE CRITERIA
+
+The project will be considered ready for presentation when:
+
+- The homepage looks premium and professional.
+- All main navigation links work.
+- Course categories work.
+- Individual course pages load dynamically.
+- Search and filtering work.
+- Admission enquiry forms save records.
+- Admin dashboard displays database information.
+- CMS can update website content.
+- Gallery management works.
+- Notices can be published.
+- Student Zone interfaces are available.
+- Demo verification flows work using fictional records.
+- Branch registration submissions are stored.
+- Resume submission works in the demo environment.
+- Admin authentication works.
+- Role permissions are enforced.
+- The website is responsive.
+- The database is connected.
+- No major broken links or errors remain.
+
+---
+
+# 22. FINAL PRODUCT VISION
+
+The finished product should be positioned as:
+
+## AMBITION INSTITUTE – DIGITAL EDUCATION & STUDENT SERVICES PLATFORM
+
+A unified digital platform that helps the institute:
+
+- Present its courses professionally.
+- Improve online visibility.
+- Generate admission enquiries.
+- Organise its course catalogue.
+- Manage website content.
+- Track student enquiries.
+- Improve student access to services.
+- Modernise enrollment and certificate verification interfaces.
+- Manage branch applications.
+- Present student achievements and career opportunities.
+
+The final website should be impressive enough to demonstrate to the institute's director and management team as a serious website redevelopment proposal.
+
+Build the complete working demonstration, not just a static homepage or design mockup.
+
+Prioritise the public website, course catalogue, CMS, admission enquiry system and admin dashboard first. Implement student services using isolated demo data until authorised existing records and backend access are supplied.
+
+Start by analysing the existing website, preparing the content inventory and defining the database. Then proceed with the design and implementation.

@@ -1,0 +1,437 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Authenticated platform user with role-based access control.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "role": { "type": "string", "enum": ["super_admin", "admission_manager", "content_editor", "branch_manager", "student_services", "student"] },
+        "enrollmentNumber": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "fullName", "email", "role", "createdAt"]
+    },
+    "CourseCategory": {
+      "title": "CourseCategory",
+      "description": "Academic training category for organizing institute programmes.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "slug": { "type": "string", "minLength": 2, "maxLength": 120, "pattern": "^[a-z0-9\\-]+$" },
+        "description": { "type": "string", "maxLength": 600 },
+        "sortOrder": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "slug", "description", "sortOrder"]
+    },
+    "Course": {
+      "title": "Course",
+      "description": "Technical, CAD, IT, or vocational course entry in the institute catalogue.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 100, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "slug": { "type": "string", "minLength": 2, "maxLength": 160, "pattern": "^[a-z0-9\\-]+$" },
+        "categoryId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "categoryName": { "type": "string", "maxLength": 120 },
+        "courseCode": { "type": "string", "maxLength": 40 },
+        "duration": { "type": "string", "maxLength": 80 },
+        "eligibility": { "type": "string", "maxLength": 160 },
+        "shortIntro": { "type": "string", "maxLength": 400 },
+        "overview": { "type": "string", "maxLength": 2500 },
+        "syllabus": { "type": "array" },
+        "skills": { "type": "array" },
+        "practicalInfo": { "type": "string", "maxLength": 1000 },
+        "careerOpportunities": { "type": "string", "maxLength": 1000 },
+        "certificationInfo": { "type": "string", "maxLength": 600 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "status": { "type": "string", "enum": ["active", "pending_confirmation", "archived"] },
+        "verificationStatus": { "type": "string", "enum": ["verified", "pending_confirmation", "content_required"] },
+        "featured": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "title", "slug", "categoryId", "courseCode", "duration", "eligibility", "status", "verificationStatus", "featured"]
+    },
+    "AdmissionEnquiry": {
+      "title": "AdmissionEnquiry",
+      "description": "Student admission enquiry submitted via public portal.",
+      "type": "object",
+      "properties": {
+        "enquiryNumber": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "studentName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "mobile": { "type": "string", "minLength": 8, "maxLength": 20 },
+        "whatsapp": { "type": "string", "maxLength": 20 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "dob": { "type": "string", "maxLength": 20 },
+        "gender": { "type": "string", "maxLength": 30 },
+        "qualification": { "type": "string", "maxLength": 100 },
+        "passingYear": { "type": "string", "maxLength": 10 },
+        "courseId": { "type": "string", "maxLength": 100 },
+        "courseTitle": { "type": "string", "maxLength": 160 },
+        "preferredBatch": { "type": "string", "maxLength": 60 },
+        "trainingMode": { "type": "string", "maxLength": 40 },
+        "city": { "type": "string", "maxLength": 80 },
+        "state": { "type": "string", "maxLength": 80 },
+        "message": { "type": "string", "maxLength": 1500 },
+        "consentAccepted": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["New", "Contacted", "Interested", "Follow-up Required", "Application Submitted", "Admission Confirmed", "Not Interested"] },
+        "assignedTo": { "type": "string", "maxLength": 120 },
+        "followupDate": { "type": "string", "maxLength": 30 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["enquiryNumber", "studentName", "mobile", "email", "qualification", "courseId", "courseTitle", "city", "state", "consentAccepted", "status", "createdAt"]
+    },
+    "EnquiryFollowup": {
+      "title": "EnquiryFollowup",
+      "description": "Counsellor follow-up log entry tied to an admission enquiry.",
+      "type": "object",
+      "properties": {
+        "enquiryId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "counsellorEmail": { "type": "string", "maxLength": 160 },
+        "note": { "type": "string", "minLength": 2, "maxLength": 1000 },
+        "followupDate": { "type": "string", "maxLength": 30 },
+        "status": { "type": "string", "enum": ["New", "Contacted", "Interested", "Follow-up Required", "Application Submitted", "Admission Confirmed", "Not Interested"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["enquiryId", "counsellorEmail", "note", "status", "createdAt"]
+    },
+    "Student": {
+      "title": "Student",
+      "description": "Isolated demonstration student record for Student Zone and admin workflows.",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "enrollmentNumber": { "type": "string", "minLength": 4, "maxLength": 40, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dateOfBirth": { "type": "string", "maxLength": 20 },
+        "courseId": { "type": "string", "maxLength": 100 },
+        "courseTitle": { "type": "string", "maxLength": 160 },
+        "admissionDate": { "type": "string", "maxLength": 20 },
+        "batchTiming": { "type": "string", "maxLength": 60 },
+        "status": { "type": "string", "enum": ["active", "completed", "suspended"] },
+        "admitCardAvailable": { "type": "boolean" },
+        "examCenter": { "type": "string", "maxLength": 200 },
+        "examDate": { "type": "string", "maxLength": 40 },
+        "isDemoRecord": { "type": "boolean" }
+      },
+      "required": ["studentName", "enrollmentNumber", "dateOfBirth", "courseTitle", "admissionDate", "status", "isDemoRecord"]
+    },
+    "CertificateVerification": {
+      "title": "CertificateVerification",
+      "description": "Minimal non-PII certificate lookup record keyed by certificateNumber.",
+      "type": "object",
+      "properties": {
+        "certificateNumber": { "type": "string", "maxLength": 40, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentDisplayName": { "type": "string", "maxLength": 120 },
+        "courseTitle": { "type": "string", "maxLength": 160 },
+        "issueDate": { "type": "string", "maxLength": 20 },
+        "verificationStatus": { "type": "string", "enum": ["valid", "revoked"] },
+        "isDemoRecord": { "type": "boolean" }
+      },
+      "required": ["certificateNumber", "studentDisplayName", "courseTitle", "issueDate", "verificationStatus", "isDemoRecord"]
+    },
+    "EnrollmentVerification": {
+      "title": "EnrollmentVerification",
+      "description": "Minimal enrollment verification record keyed by enrollmentNumber.",
+      "type": "object",
+      "properties": {
+        "enrollmentNumber": { "type": "string", "maxLength": 40, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dateOfBirth": { "type": "string", "maxLength": 20 },
+        "studentDisplayName": { "type": "string", "maxLength": 120 },
+        "courseTitle": { "type": "string", "maxLength": 160 },
+        "session": { "type": "string", "maxLength": 40 },
+        "status": { "type": "string", "enum": ["active", "completed", "suspended"] },
+        "isDemoRecord": { "type": "boolean" }
+      },
+      "required": ["enrollmentNumber", "dateOfBirth", "studentDisplayName", "courseTitle", "session", "status", "isDemoRecord"]
+    },
+    "StudentResult": {
+      "title": "StudentResult",
+      "description": "Demo examination result record keyed by enrollmentNumber.",
+      "type": "object",
+      "properties": {
+        "enrollmentNumber": { "type": "string", "maxLength": 40, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentDisplayName": { "type": "string", "maxLength": 120 },
+        "courseTitle": { "type": "string", "maxLength": 160 },
+        "resultStatus": { "type": "string", "enum": ["Pass", "Distinction", "Pending", "Fail"] },
+        "grade": { "type": "string", "maxLength": 20 },
+        "examinationDate": { "type": "string", "maxLength": 30 },
+        "isDemoRecord": { "type": "boolean" }
+      },
+      "required": ["enrollmentNumber", "studentDisplayName", "courseTitle", "resultStatus", "examinationDate", "isDemoRecord"]
+    },
+    "Notice": {
+      "title": "Notice",
+      "description": "Institute news, announcement, or circular.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "category": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "documentUrl": { "type": "string", "maxLength": 500 },
+        "publicationDate": { "type": "string", "maxLength": 30 },
+        "status": { "type": "string", "enum": ["published", "draft", "archived"] },
+        "isArchiveReview": { "type": "boolean" }
+      },
+      "required": ["title", "category", "description", "publicationDate", "status"]
+    },
+    "Faculty": {
+      "title": "Faculty",
+      "description": "Faculty profile managed through CMS.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "designation": { "type": "string", "maxLength": 120 },
+        "qualification": { "type": "string", "maxLength": 160 },
+        "department": { "type": "string", "maxLength": 120 },
+        "experience": { "type": "string", "maxLength": 80 },
+        "photograph": { "type": "string", "maxLength": 500 },
+        "biography": { "type": "string", "maxLength": 1500 },
+        "status": { "type": "string", "enum": ["published", "draft"] }
+      },
+      "required": ["name", "designation", "department", "status"]
+    },
+    "GalleryItem": {
+      "title": "GalleryItem",
+      "description": "Institute photo or video gallery item.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "mediaType": { "type": "string", "enum": ["photo", "video"] },
+        "category": { "type": "string", "maxLength": 80 },
+        "caption": { "type": "string", "maxLength": 400 },
+        "status": { "type": "string", "enum": ["published", "draft"] }
+      },
+      "required": ["title", "imageUrl", "mediaType", "category", "status"]
+    },
+    "Testimonial": {
+      "title": "Testimonial",
+      "description": "Student testimonial with explicit sample/approved status.",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "course": { "type": "string", "maxLength": 140 },
+        "testimonial": { "type": "string", "minLength": 5, "maxLength": 1000 },
+        "photograph": { "type": "string", "maxLength": 500 },
+        "approvalStatus": { "type": "string", "enum": ["published", "pending", "archived"] },
+        "isSample": { "type": "boolean" }
+      },
+      "required": ["studentName", "course", "testimonial", "approvalStatus", "isSample"]
+    },
+    "Placement": {
+      "title": "Placement",
+      "description": "Career placement record or sample achievement.",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "course": { "type": "string", "maxLength": 140 },
+        "companyName": { "type": "string", "maxLength": 140 },
+        "jobRole": { "type": "string", "maxLength": 120 },
+        "year": { "type": "string", "maxLength": 10 },
+        "status": { "type": "string", "enum": ["published", "draft"] },
+        "isDemoRecord": { "type": "boolean" }
+      },
+      "required": ["studentName", "course", "companyName", "jobRole", "year", "status", "isDemoRecord"]
+    },
+    "Branch": {
+      "title": "Branch",
+      "description": "Approved institute branch directory record.",
+      "type": "object",
+      "properties": {
+        "branchCode": { "type": "string", "maxLength": 40 },
+        "branchName": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "directorName": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "address": { "type": "string", "maxLength": 300 },
+        "city": { "type": "string", "maxLength": 80 },
+        "state": { "type": "string", "maxLength": 80 },
+        "status": { "type": "string", "enum": ["approved", "inactive"] }
+      },
+      "required": ["branchCode", "branchName", "directorName", "city", "state", "status"]
+    },
+    "BranchApplication": {
+      "title": "BranchApplication",
+      "description": "Prospective branch partner application.",
+      "type": "object",
+      "properties": {
+        "applicationNumber": { "type": "string", "maxLength": 40 },
+        "branchName": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "directorName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "contactNumber": { "type": "string", "minLength": 8, "maxLength": 20 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "address": { "type": "string", "maxLength": 300 },
+        "city": { "type": "string", "maxLength": 80 },
+        "state": { "type": "string", "maxLength": 80 },
+        "proposedCourses": { "type": "string", "maxLength": 600 },
+        "infrastructureDetails": { "type": "string", "maxLength": 1000 },
+        "message": { "type": "string", "maxLength": 1000 },
+        "supportingDocName": { "type": "string", "maxLength": 200 },
+        "assignedBranchCode": { "type": "string", "maxLength": 40 },
+        "applicationStatus": { "type": "string", "enum": ["New Application", "Under Review", "Documents Required", "Approved", "Rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["applicationNumber", "branchName", "directorName", "contactNumber", "email", "city", "state", "applicationStatus", "createdAt"]
+    },
+    "ResumeSubmission": {
+      "title": "ResumeSubmission",
+      "description": "Student placement resume submission restricted to placement administrators.",
+      "type": "object",
+      "properties": {
+        "applicantName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "phone": { "type": "string", "minLength": 8, "maxLength": 20 },
+        "course": { "type": "string", "maxLength": 140 },
+        "qualification": { "type": "string", "maxLength": 120 },
+        "skills": { "type": "string", "maxLength": 500 },
+        "resumeFileName": { "type": "string", "maxLength": 200 },
+        "consentAccepted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["applicantName", "email", "phone", "course", "skills", "resumeFileName", "consentAccepted", "createdAt"]
+    },
+    "DownloadItem": {
+      "title": "DownloadItem",
+      "description": "Publicly accessible prospectus, syllabus, form, or academic calendar document.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "category": { "type": "string", "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 400 },
+        "fileUrl": { "type": "string", "maxLength": 500 },
+        "status": { "type": "string", "enum": ["published", "draft"] }
+      },
+      "required": ["title", "category", "status"]
+    },
+    "StudentFeedback": {
+      "title": "StudentFeedback",
+      "description": "Feedback submitted by students, moderated by staff before publication.",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "course": { "type": "string", "maxLength": 140 },
+        "rating": { "type": "number" },
+        "comments": { "type": "string", "minLength": 5, "maxLength": 1000 },
+        "approvalStatus": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["studentName", "course", "rating", "comments", "approvalStatus", "createdAt"]
+    },
+    "SiteSetting": {
+      "title": "SiteSetting",
+      "description": "CMS-editable institute configuration, homepage banners, about copy, and contact details.",
+      "type": "object",
+      "properties": {
+        "settingKey": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "data": { "type": "object" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["settingKey", "data", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable administrative action log.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "userEmail": { "type": "string", "maxLength": 160 },
+        "action": { "type": "string", "maxLength": 120 },
+        "entityType": { "type": "string", "maxLength": 80 },
+        "entityId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 400 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "userEmail", "action", "entityType", "entityId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{uid}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "User profiles and RBAC role assignments."
+    },
+    "/course_categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/CourseCategory" },
+      "description": "Course category definitions."
+    },
+    "/courses/{courseId}": {
+      "schema": { "$ref": "#/entities/Course" },
+      "description": "Course catalogue entries."
+    },
+    "/admission_enquiries/{enquiryId}": {
+      "schema": { "$ref": "#/entities/AdmissionEnquiry" },
+      "description": "Admission enquiries submitted by prospective students."
+    },
+    "/admission_enquiries/{enquiryId}/followups/{followupId}": {
+      "schema": { "$ref": "#/entities/EnquiryFollowup" },
+      "description": "Counsellor follow-up history for an enquiry."
+    },
+    "/students/{studentId}": {
+      "schema": { "$ref": "#/entities/Student" },
+      "description": "Isolated demonstration student records."
+    },
+    "/certificate_verifications/{certNumber}": {
+      "schema": { "$ref": "#/entities/CertificateVerification" },
+      "description": "Minimal non-PII certificate lookup records."
+    },
+    "/enrollment_verifications/{enrollmentNumber}": {
+      "schema": { "$ref": "#/entities/EnrollmentVerification" },
+      "description": "Minimal enrollment verification records."
+    },
+    "/student_results/{enrollmentNumber}": {
+      "schema": { "$ref": "#/entities/StudentResult" },
+      "description": "Demo student result lookup records."
+    },
+    "/notices/{noticeId}": {
+      "schema": { "$ref": "#/entities/Notice" },
+      "description": "Institute news and announcements."
+    },
+    "/faculty/{facultyId}": {
+      "schema": { "$ref": "#/entities/Faculty" },
+      "description": "Faculty directory profiles."
+    },
+    "/gallery/{itemId}": {
+      "schema": { "$ref": "#/entities/GalleryItem" },
+      "description": "Photo and video gallery items."
+    },
+    "/testimonials/{itemId}": {
+      "schema": { "$ref": "#/entities/Testimonial" },
+      "description": "Student testimonials."
+    },
+    "/placements/{placementId}": {
+      "schema": { "$ref": "#/entities/Placement" },
+      "description": "Placement and student achievement records."
+    },
+    "/branches/{branchId}": {
+      "schema": { "$ref": "#/entities/Branch" },
+      "description": "Approved institute branch directory."
+    },
+    "/branch_applications/{appId}": {
+      "schema": { "$ref": "#/entities/BranchApplication" },
+      "description": "Submitted branch franchise/center applications."
+    },
+    "/resumes/{resumeId}": {
+      "schema": { "$ref": "#/entities/ResumeSubmission" },
+      "description": "Submitted placement resumes."
+    },
+    "/downloads/{downloadId}": {
+      "schema": { "$ref": "#/entities/DownloadItem" },
+      "description": "Important institute downloadable documents."
+    },
+    "/student_feedback/{feedbackId}": {
+      "schema": { "$ref": "#/entities/StudentFeedback" },
+      "description": "Student feedback submissions."
+    },
+    "/site_settings/{settingKey}": {
+      "schema": { "$ref": "#/entities/SiteSetting" },
+      "description": "CMS site-wide content and configuration."
+    },
+    "/audit_logs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Administrative audit trail."
+    }
+  }
+}
